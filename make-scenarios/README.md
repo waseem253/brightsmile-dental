@@ -4,10 +4,8 @@ This folder holds JSON blueprints for the two Make.com scenarios that power Aria
 
 ## Files
 
-- `check-availability.blueprint.json` — returns 3 open appointment slots
-- `book-appointment.blueprint.json` — writes a Google Calendar event and confirms
-
-> **Status:** placeholders — exports to be added. Until then, this README documents the scenario shapes.
+- [`checkAvailability.blueprint.json`](./checkAvailability.blueprint.json) — returns 3 open appointment slots
+- [`bookAppointment.blueprint.json`](./bookAppointment.blueprint.json) — writes a Google Calendar event and confirms
 
 ## How to export from Make.com
 

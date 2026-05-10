@@ -57,16 +57,17 @@ Full architecture details: [`ARCHITECTURE.md`](./ARCHITECTURE.md).
 
 ```
 brightsmile-dental/
-├── index.html                       # Landing page (deployed to Vercel)
-├── README.md                        # This file
-├── ARCHITECTURE.md                  # Architecture + diagrams
-├── case-study.md                    # 1-page case study
+├── index.html                          # Landing page (deployed to Vercel)
+├── README.md                           # This file
+├── ARCHITECTURE.md                     # Architecture + diagrams
+├── case-study.md                       # 1-page case study (markdown)
+├── case-study.pdf                      # 1-page case study (PDF — Upwork portfolio piece)
 ├── prompts/
-│   └── aria-system-prompt.md        # Aria's full v1 system prompt
+│   └── aria-system-prompt.md           # Aria's full v1 system prompt
 └── make-scenarios/
-    ├── README.md                    # Scenario import/export instructions
-    ├── check-availability.blueprint.json   # (export from Make.com)
-    └── book-appointment.blueprint.json     # (export from Make.com)
+    ├── README.md                       # Scenario import/export instructions
+    ├── checkAvailability.blueprint.json   # Make.com blueprint export
+    └── bookAppointment.blueprint.json     # Make.com blueprint export
 ```
 
 ## Local preview
